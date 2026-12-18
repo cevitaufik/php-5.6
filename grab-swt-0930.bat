@@ -1,1 +1,0 @@
-php e:\xampp\vbs\internal\grab-swt-0930.php

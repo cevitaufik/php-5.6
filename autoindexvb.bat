@@ -1,1 +1,0 @@
-php e:\xampp\vbs\internal\autoindexvb.php

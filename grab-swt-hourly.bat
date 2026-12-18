@@ -1,1 +1,0 @@
-php e:\xampp\vbs\internal\grab-swt-hourly.php

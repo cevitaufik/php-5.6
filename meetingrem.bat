@@ -1,1 +1,0 @@
-php e:\xampp\htdocs\sendreminder.php

@@ -1,1 +1,0 @@
-php e:\xampp\vbs\internal\progrep-sendmail.php
