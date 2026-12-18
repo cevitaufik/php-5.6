@@ -1,0 +1,1 @@
+php e:\xampp\vbs\internalui\syncjspdbnew.php

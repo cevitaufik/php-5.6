@@ -1,0 +1,1 @@
+php e:\xampp\vbs\atr\upnom.php
